@@ -6,8 +6,6 @@
   </picture>
 </h1>
 
----
-
 <details>
 <summary>A personal note on availability</summary>
 
